@@ -8,7 +8,7 @@ I have three years of professional software engineering experience across seven 
 
 - [Claude Code Engineering System](https://github.com/tylerkleeberger/claude-code-engineering-system) is an installable three-plugin marketplace: a plan-to-release engineering system with TDD and deterministic hooks, a parallel review swarm with isolated specialist agents, and an evidence-first research system.
 - [Repo Context MCP](https://github.com/tylerkleeberger/repo-context-mcp) is a read-only TypeScript MCP server for repository orientation. It uses path containment, symlink checks, credential redaction, allowlisted Git execution, and a real stdio protocol test.
-- [Engineering Knowledge Lab](https://github.com/tylerkleeberger/engineering-knowledge-lab) is a Python RAG and LLMOps learning experiment over a synthetic engineering corpus. It implements LiteLLM routing, Langfuse tracing, Postgres with pgvector, hybrid retrieval, reranking, abstention, and layered evaluation.
+- [Engineering Knowledge Lab](https://github.com/tylerkleeberger/engineering-knowledge-lab) is an AI-assisted RAG and LLMOps learning experiment, implemented in Python over a synthetic engineering corpus. It demonstrates LiteLLM routing, Langfuse tracing, Postgres with pgvector, hybrid retrieval, reranking, abstention, and layered evaluation without claiming independent Python fluency.
 - [Workshop Decks](https://tylerkleeberger.github.io/workshop-decks/) contains public teaching material for technical and AI topics.
 
 The three software systems have been tested from clean consumer paths: marketplace installation into a blank Claude Code configuration, MCP installation from a packed npm artifact, and 54 offline knowledge-lab tests.
