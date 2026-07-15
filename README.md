@@ -22,6 +22,6 @@ The three software systems have been tested from clean consumer paths: marketpla
 
 ## Private work
 
-My private systems include a running Postgres-backed multi-agent operating system, a TypeScript agent-framework prototype on the Anthropic SDK, a CASS engagement-system prototype being exercised through a substantial KCS engagement, pre-launch product work, an engineering knowledge and recall system, and an AI-literacy curriculum. Those items are described only at the architecture level in my [portfolio](https://tylerkleeberger.github.io/); client implementation, operating data, and reusable methodology remain closed.
+My private systems include a running Postgres-backed multi-agent operating system, a TypeScript agent-framework prototype on the Anthropic SDK, a CASS engagement-system prototype, pre-launch product work, an engineering knowledge and recall system, and an AI-literacy curriculum. Those items are described only at the architecture level in my [portfolio](https://tylerkleeberger.github.io/); client implementation, operating data, and reusable methodology remain closed.
 
 Northwest Ohio · Remote US · [tylerkleeberger@gmail.com](mailto:tylerkleeberger@gmail.com)
