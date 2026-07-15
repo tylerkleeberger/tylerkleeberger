@@ -1,6 +1,6 @@
 # Tyler Kleeberger
 
-Product and AI engineer working across full-stack delivery, agent tooling, evaluation, and technical enablement.
+Full-stack software and AI engineer working across product delivery, agent tooling, evaluation, and technical enablement.
 
 I have three years of professional software engineering experience across seven enterprise consulting engagements. My production work is primarily TypeScript and Node with Angular, NestJS, React, Next.js, AWS, and Nx. Before engineering, I spent thirteen years teaching, publishing, speaking, and leading nonprofit organizations. That background now shows up in product discovery, client communication, technical authorship, workshops, and mentoring.
 
